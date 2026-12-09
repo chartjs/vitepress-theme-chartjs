@@ -49,7 +49,7 @@ jobs:
       # actionlint's action downloads a Linux binary.
       - name: Lint workflows
         if: runner.os == 'Linux'
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
 
   # The example site on the lowest versions the peer ranges allow. Vue's floor is the one VitePress 1.6.0 depends on, and
   # no 4.0.0 of Chart.js was published. Adding them rewrites the site's package.json and lockfile in the checkout only,
