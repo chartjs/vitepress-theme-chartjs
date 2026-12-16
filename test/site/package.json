@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "chartjs-adapter-luxon": "^1.3.1",
     "luxon": "^3.7.2",
     "vitepress": "^1.6.4",
